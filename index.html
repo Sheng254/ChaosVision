@@ -2,48 +2,46 @@
 <html lang="en" prefix="og: https://ogp.me/ns#">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
     <title>ChaosVision</title>
     
     <!-- DNS Preconnect for Performance & Core Web Vitals -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
-    <link rel="preconnect" href="https://unpkg.com" crossorigin />
 
     <!-- Primary Meta Tags -->
     <meta name="title" content="ChaosVision" />
-    <meta name="description" content="An interactive computational laboratory and generative art studio for non-linear dynamical systems, 3D strange attractors, double pendulum swarms, and fractal bifurcations." />
-    <meta name="keywords" content="Chaos Theory, Strange Attractor, Lorenz Attractor, Aizawa Attractor, Double Pendulum, Lyapunov Exponent, Feigenbaum Bifurcation, Generative Art, Web Audio API, Canvas 3D, Sheng254, Nonlinear Dynamics, Mathematical Physics, Clifford Map, Peter de Jong Map, Halvorsen, Thomas Attractor, Rossler, Chen System" />
+    <meta name="description" content="A navigable atlas of chaos: drag across a live Lyapunov map of parameter space and watch strange attractors, rendered from hundreds of thousands of GPU particles, morph and sound in real time." />
+    <meta name="keywords" content="Chaos Theory, Strange Attractor, Lyapunov Exponent, Parameter Space, Lorenz Attractor, Rössler, Hénon Map, Double Pendulum, Duffing Oscillator, Standard Map, Clifford Attractor, Generative Art, WebGL2, Audification, Nonlinear Dynamics, Sheng254" />
     <meta name="author" content="Sheng254" />
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
     <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
     <meta name="bingbot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
     <meta name="rating" content="General" />
-    <meta name="theme-color" content="#05050a" />
+    <meta name="theme-color" content="#07070a" />
     <meta name="color-scheme" content="dark" />
     <link rel="canonical" href="https://sheng254.github.io/ChaosVision/" />
 
     <!-- Favicon -->
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌀</text></svg>" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 fill=%22%2307070a%22/><path d=%22M16 16c-9-10-13 6-6 6s9-12 12-12 3 16-6 6z%22 fill=%22none%22 stroke=%22%23f0a23c%22 stroke-width=%222%22/></svg>" />
 
     <!-- Open Graph / Facebook / LinkedIn / Discord Previews -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://sheng254.github.io/ChaosVision/" />
     <meta property="og:title" content="ChaosVision" />
-    <meta property="og:description" content="Explore deterministic chaos, 3D strange attractors, double pendulum swarms, and generative ambient soundscapes in real-time." />
+    <meta property="og:description" content="Drag across a live map of order and chaos and watch strange attractors morph, drawn by GPU particles and played as sound." />
     <meta property="og:site_name" content="ChaosVision" />
-    <meta property="og:image" content="https://sheng254.github.io/ChaosVision/assets/chaosvision.webp" />
-    <meta property="og:image:type" content="image/webp" />
-    <meta property="og:image:alt" content="ChaosVision 3D Strange Attractors and Chaos Theory Simulation Studio" />
+    <meta property="og:image" content="https://sheng254.github.io/ChaosVision/assets/preview.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:alt" content="ChaosVision: a strange attractor beside its map of order and chaos" />
 
     <!-- Twitter / X Card Previews -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:url" content="https://sheng254.github.io/ChaosVision/" />
     <meta name="twitter:title" content="ChaosVision" />
-    <meta name="twitter:description" content="Explore deterministic chaos, 3D strange attractors, double pendulum swarms, and generative ambient soundscapes in real-time." />
-    <meta name="twitter:image" content="https://sheng254.github.io/ChaosVision/assets/chaosvision.webp" />
-    <meta name="twitter:image:alt" content="ChaosVision 3D Strange Attractors and Chaos Theory Simulation Studio" />
+    <meta name="twitter:description" content="Drag across a live map of order and chaos and watch strange attractors morph, drawn by GPU particles and played as sound." />
+    <meta name="twitter:image" content="https://sheng254.github.io/ChaosVision/assets/preview.png" />
+    <meta name="twitter:image:alt" content="ChaosVision: a strange attractor beside its map of order and chaos" />
     <meta name="twitter:creator" content="@Sheng254" />
 
     <!-- Schema.org JSON-LD Structured Data for Search Engines -->
@@ -56,11 +54,11 @@
           "@id": "https://sheng254.github.io/ChaosVision/#webapp",
           "name": "ChaosVision",
           "url": "https://sheng254.github.io/ChaosVision/",
-          "description": "An interactive computational laboratory and generative art studio for non-linear dynamical systems, 3D strange attractors, double pendulum swarms, and fractal bifurcations.",
+          "description": "A navigable atlas of chaos: drag across a live Lyapunov map of parameter space and watch strange attractors, rendered from hundreds of thousands of GPU particles, morph and sound in real time.",
           "applicationCategory": "EducationalApplication, MultimediaApplication, Simulation",
           "applicationSubCategory": "Interactive Physics & Mathematical Simulation",
           "operatingSystem": "All modern web browsers (Chrome, Firefox, Safari, Edge)",
-          "browserRequirements": "Requires WebGL or HTML5 Canvas and Web Audio API support",
+          "browserRequirements": "Requires WebGL2 with floating-point render targets; Web Audio for sound",
           "inLanguage": "en",
           "isAccessibleForFree": true,
           "author": {
@@ -73,443 +71,189 @@
             "price": "0",
             "priceCurrency": "USD"
           },
-          "screenshot": "https://sheng254.github.io/ChaosVision/assets/chaosvision.webp",
+          "screenshot": "https://sheng254.github.io/ChaosVision/assets/preview.png",
           "featureList": [
-            "3D Continuous Strange Attractors: Lorenz Attractor, Aizawa Attractor, Thomas Labyrinth, Rossler Attractor, Chen System, Halvorsen Attractor",
-            "2D Discrete Chaotic Maps: Peter de Jong Map, Clifford Map, Hopalong Attractor, Ikeda Optical Cavity, Gumowski-Mira, Tinkerbell Map",
-            "Lagrangian Double Pendulum Swarm with Lyapunov Divergence Tracking",
-            "3D Feigenbaum Bifurcation Delay Coordinate Manifold",
-            "Visual AST Equation Editor with Real-Time Math Compilation",
-            "8-Voice Polyphonic Physics-Coupled Generative Zen Soundscapes (Web Audio API)",
-            "13-Exhibit Interactive Museum Tour Deck with Educational Scientific Narratives",
-            "High-Resolution 4K Ultra-HD Wallpaper Renderer",
-            "Universal Vector SVG Path Exporter for Plotters and Laser Cutters",
-            "High-Fidelity Parameter URL Serialization and Sharing"
+            "Live Lyapunov-exponent map of parameter space, computed on the GPU, that you navigate by dragging",
+            "Flows: Lorenz, Rössler, Thomas, Halvorsen, Duffing oscillator, double pendulum",
+            "Maps: logistic map, circle map, Hénon, Ikeda, Chirikov standard map, Clifford",
+            "Density rendering from up to half a million GPU particles with logarithmic tone mapping",
+            "Sound that follows one orbit: a repeating phrase in order, a never-repeating one in chaos",
+            "Equation editor for your own flows and maps, compiled to GPU, CPU and audio from one expression",
+            "Largest Lyapunov exponent readout, verified against published values",
+            "Shareable links and PNG export"
           ],
-          "keywords": "Chaos Theory, Strange Attractors, Lorenz Attractor, Aizawa Attractor, Double Pendulum, Lyapunov Exponent, Feigenbaum Bifurcation, Generative Art, Web Audio API, Canvas 3D, Sheng254, Nonlinear Dynamics, Mathematical Physics, Peter de Jong Map, Clifford Map, Halvorsen, Thomas Attractor, Rossler, Chen System, Numerical Integration RK4"
+          "keywords": "Chaos Theory, Strange Attractors, Lyapunov Exponent, Parameter Space, Lorenz Attractor, Hénon Map, Double Pendulum, Generative Art, WebGL2, Audification, Nonlinear Dynamics, Runge-Kutta"
         },
         {
           "@type": "WebSite",
           "@id": "https://sheng254.github.io/ChaosVision/#website",
           "url": "https://sheng254.github.io/ChaosVision/",
           "name": "ChaosVision",
-          "description": "Interactive 3D Strange Attractor & Chaos Theory Laboratory",
+          "description": "A navigable atlas of chaos",
           "inLanguage": "en"
         }
       ]
     }
     </script>
 
-    <!-- Vector Icons and Stylesheets -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <!-- The font must not hold up the first frame: load it without blocking, fall back to the system monospace. -->
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" /></noscript>
     <link rel="stylesheet" href="styles.css" />
-
-    <!-- MathLive for Interactive Visual Math Input -->
-    <script defer src="https://unpkg.com/mathlive"></script>
+    <!-- Fetch every module at once instead of one import level at a time. -->
+    <link rel="modulepreload" href="src/main.js" />
+    <link rel="modulepreload" href="src/core/system.js" />
+    <link rel="modulepreload" href="src/core/expr.js" />
+    <link rel="modulepreload" href="src/core/lyapunov.js" />
+    <link rel="modulepreload" href="src/core/catalog.js" />
+    <link rel="modulepreload" href="src/core/compute.js" />
+    <link rel="modulepreload" href="src/core/worker.js" />
+    <link rel="modulepreload" href="src/gpu/renderer.js" />
+    <link rel="modulepreload" href="src/gpu/atlas.js" />
+    <link rel="modulepreload" href="src/gpu/gl.js" />
+    <link rel="modulepreload" href="src/audio/engine.js" />
+    <link rel="modulepreload" href="src/ui/camera.js" />
+    <link rel="modulepreload" href="src/ui/dom.js" />
+    <link rel="modulepreload" href="src/ui/themes.js" />
+    <link rel="modulepreload" href="src/ui/commands.js" />
+    <link rel="modulepreload" href="src/ui/share.js" />
   </head>
   <body>
-    <!-- Fullscreen Interactive Canvas -->
-    <canvas id="main-canvas"></canvas>
+    <canvas id="stage" aria-label="Picture of the selected system. Drag to turn it, scroll to zoom."></canvas>
 
-    <!-- Top Navigation Bar -->
-    <nav class="top-nav">
-      <div class="brand-section">
-        <span class="brand-logo">🌀</span>
-        <h1 class="brand-title">ChaosVision</h1>
+    <button id="panel-toggle" class="btn" type="button" aria-controls="left" aria-expanded="false">Controls</button>
+
+    <aside id="left" class="panel" aria-label="Controls">
+      <div class="brand">ChaosVision <span>an atlas of chaos</span><button id="panel-hide" class="link" type="button" aria-controls="left" title="Hide the controls (H hides everything)">Hide</button></div>
+
+      <div class="system-row">
+        <button id="sys-prev" class="step" type="button" aria-label="Previous system" title="Previous system (←)">‹</button>
+        <button id="system-btn" class="system-btn" type="button" aria-haspopup="dialog" title="See all systems (/)">
+          <span id="system-name">Lorenz</span>
+          <span class="all">all systems</span>
+        </button>
+        <button id="sys-next" class="step" type="button" aria-label="Next system" title="Next system (→)">›</button>
       </div>
+      <p id="system-blurb" class="blurb"></p>
 
-      <div class="nav-actions">
-        <button id="btn-tutorial" class="btn-glass" data-tooltip="Interactive studio guide explaining controls and shortcuts">
-          <i class="fas fa-book-open"></i>
-          <span class="btn-label">Tutorial</span>
-        </button>
-
-        <button id="btn-museum-tour" class="btn-glass btn-primary" data-tooltip="Launch the interactive live guided tour across all 13 chaos exhibits">
-          <i class="fas fa-landmark"></i>
-          <span class="btn-label">Museum Tour</span>
-        </button>
-
-        <button id="btn-sound-toggle" class="btn-glass" data-tooltip="Toggle relaxing ambient generative soundscape">
-          <i class="fas fa-wave-square"></i>
-          <span class="btn-label">Audio: OFF</span>
-        </button>
-
-        <button id="btn-reset-camera" class="btn-glass" data-tooltip="Recenter camera angle, position, and zoom">
-          <i class="fas fa-arrows-rotate"></i>
-          <span class="btn-label">Recenter</span>
-        </button>
-
-        <button id="btn-auto-rotate" class="btn-glass active" data-tooltip="Toggle continuous camera auto-rotation">
-          <i class="fas fa-compass"></i>
-          <span class="btn-label">Auto-Rotate: ON</span>
-        </button>
-
-        <button id="btn-share" class="btn-glass" data-tooltip="Copy link with your exact parameters, colors, and camera angle">
-          <i class="fas fa-link"></i>
-          <span class="btn-label">Share</span>
-        </button>
-
-        <button id="btn-export-svg" class="btn-glass" data-tooltip="Export vector SVG curves for pen plotters and laser cutters">
-          <i class="fas fa-bezier-curve"></i>
-          <span class="btn-label">Vector SVG</span>
-        </button>
-
-        <button id="btn-export-4k" class="btn-glass" data-tooltip="Render and download high-resolution 4K Ultra-HD wallpaper">
-          <i class="fas fa-gem"></i>
-          <span class="btn-label">4K Wallpaper</span>
-        </button>
-      </div>
-    </nav>
-
-    <!-- Floating Glass HUD Control Deck -->
-    <aside id="hud-container" class="hud-panel">
-      <button id="btn-toggle-hud" class="btn-toggle-hud" data-tooltip="Collapse or expand control drawer" aria-label="Toggle Control Drawer">
-        <i class="fas fa-chevron-left"></i>
-      </button>
-
-      <div class="hud-header">
-        <span class="hud-title">Dynamical Controls</span>
-      </div>
-
-      <div class="hud-content">
-        <!-- System Selector -->
-        <div class="control-group">
-          <label class="control-label" for="system-select">Chaotic System</label>
-          <select id="system-select" class="glass-select" data-tooltip="Select a continuous strange attractor, discrete map, or physical system">
-            <optgroup label="3D Continuous Strange Attractors">
-              <option value="3d_attractor:lorenz" selected>Lorenz Attractor (Butterfly Effect)</option>
-              <option value="3d_attractor:aizawa">Aizawa Attractor (Spherical Inversion)</option>
-              <option value="3d_attractor:thomas">Thomas Labyrinth (Symmetric Loop)</option>
-              <option value="3d_attractor:rossler">Rössler Attractor (Möbius Fold)</option>
-              <option value="3d_attractor:chen">Chen System (Dual Vortex)</option>
-              <option value="3d_attractor:halvorsen">Halvorsen Attractor (Tri-Symmetric)</option>
-            </optgroup>
-            <optgroup label="2D Discrete Strange Maps">
-              <option value="2d_map:dejong">Peter de Jong (Harmonic Orbit)</option>
-              <option value="2d_map:clifford">Clifford Map (Toroidal Lattice)</option>
-              <option value="2d_map:hopalong">Hopalong Attractor (Fractal Web)</option>
-              <option value="2d_map:ikeda">Ikeda Map (Optical Cavity)</option>
-              <option value="2d_map:gumowski">Gumowski-Mira (Particle Accelerator)</option>
-              <option value="2d_map:tinkerbell">Tinkerbell Map (Discrete Vortex)</option>
-            </optgroup>
-            <optgroup label="Physical and Mathematical Dynamics">
-              <option value="pendulum:double_pendulum">Double Pendulum (Lyapunov Swarm)</option>
-              <option value="bifurcation:logistic">Feigenbaum Cascade (Period Doubling)</option>
-            </optgroup>
-            <optgroup label="Custom Sandbox">
-              <option value="custom:sandbox">Custom Sandbox (User Equation Editor)</option>
-            </optgroup>
-          </select>
+      <section id="atlas" aria-label="Map of order and chaos">
+        <div class="section-head">
+          <h2>Map</h2>
+          <label class="axis">across <select id="axis-x" aria-label="Parameter across the map"></select></label>
+          <label class="axis">up <select id="axis-y" aria-label="Parameter up the map"></select></label>
         </div>
-
-        <!-- Custom Formula Sandbox (Interactive Equation Editor) -->
-        <div id="custom-formula-section" class="custom-sandbox-panel">
-          <div class="sandbox-header">
-            <span class="control-label" style="font-weight: 600; color: var(--accent-cyan);">Equation Editor</span>
-            <button type="button" id="btn-toggle-keypad" class="btn-icon-subtle" data-tooltip="Toggle on-screen math keypad" aria-label="Toggle math keypad">
-              <i class="fas fa-keyboard"></i>
-            </button>
+        <div class="atlas-grid">
+          <div class="y-ticks"><span id="y-max"></span><span id="y-min"></span></div>
+          <div id="atlas-view" tabindex="0" role="application" aria-label="Map of order and chaos. Drag, or use the arrow keys, to change two parameters at once.">
+            <canvas id="atlas-canvas"></canvas>
+            <div id="crosshair" aria-hidden="true"></div>
+            <div id="atlas-hint" aria-hidden="true">Drag across the map</div>
+            <i id="atlas-progress" aria-hidden="true"></i>
           </div>
-
-          <!-- Quick Equation Templates -->
-          <div class="control-group" style="margin-bottom: 8px;">
-            <label class="control-label" for="custom-template-select">Equation Template</label>
-            <select id="custom-template-select" class="glass-select" style="padding: 6px 8px; font-size: 12px;">
-              <option value="peter_dejong" selected>Peter de Jong (Harmonic Orbit)</option>
-              <option value="clifford">Clifford Map (Toroidal Lattice)</option>
-              <option value="hopalong">Hopalong Attractor (Fractal Web)</option>
-              <option value="ikeda">Ikeda Map (Optical Cavity)</option>
-              <option value="gumowski">Gumowski-Mira (Particle Accelerator)</option>
-              <option value="tinkerbell">Tinkerbell Map (Discrete Vortex)</option>
-              <option value="sprott_3d">Sprott Map (3D Phase Space)</option>
-              <option value="blank">Blank (Empty Scratchpad)</option>
-            </select>
-          </div>
-
-          <!-- Dynamic Equation Inputs Container -->
-          <div id="math-equations-list"></div>
-
-          <!-- Add Equation Action Button -->
-          <button type="button" id="btn-add-equation" class="btn-glass btn-add-eq" data-tooltip="Add another equation line (e.g. z_{n+1} or helper variable)">
-            <i class="fas fa-plus"></i>
-            <span class="btn-label">Add Equation</span>
-          </button>
-
-          <!-- Collapsible Virtual Math Keypad -->
-          <div id="custom-math-keypad" class="math-keypad-container collapsed">
-            <div class="keypad-grid">
-              <button type="button" class="keypad-btn" data-latex="\sin(">\sin</button>
-              <button type="button" class="keypad-btn" data-latex="\cos(">\cos</button>
-              <button type="button" class="keypad-btn" data-latex="\tan(">\tan</button>
-              <button type="button" class="keypad-btn" data-latex="\sqrt{">√x</button>
-              <button type="button" class="keypad-btn" data-latex="^2">x²</button>
-              <button type="button" class="keypad-btn" data-latex="^{">xʸ</button>
-              <button type="button" class="keypad-btn" data-latex="\frac{}{}"><span style="font-size:11px;">a/b</span></button>
-              <button type="button" class="keypad-btn" data-latex="\pi">π</button>
-              <button type="button" class="keypad-btn" data-latex="e">e</button>
-
-              <button type="button" class="keypad-btn" data-latex="x">x</button>
-              <button type="button" class="keypad-btn" data-latex="y">y</button>
-              <button type="button" class="keypad-btn" data-latex="a">a</button>
-              <button type="button" class="keypad-btn" data-latex="b">b</button>
-              <button type="button" class="keypad-btn" data-latex="c">c</button>
-              <button type="button" class="keypad-btn" data-latex="d">d</button>
-              <button type="button" class="keypad-btn" data-latex="+">+</button>
-              <button type="button" class="keypad-btn" data-latex="-">−</button>
-              <button type="button" class="keypad-btn" data-latex="\cdot">×</button>
-            </div>
-          </div>
-
-          <div id="formula-error" class="formula-status"></div>
+          <div></div>
+          <div class="x-ticks"><span id="x-min"></span><span id="x-max"></span></div>
         </div>
+        <p class="atlas-empty">A map needs two parameters. Add another to an equation.</p>
+        <div class="legend" aria-hidden="true"><span>order</span><i class="ramp"></i><span>chaos</span><span class="esc-key"><i></i>escapes</span></div>
 
-        <!-- Palette Selector -->
-        <div class="control-group">
-          <label class="control-label" for="palette-select">Color Palette</label>
-          <select id="palette-select" class="glass-select" data-tooltip="Choose curated bioluminescent, cyberpunk, or celestial color ramps"></select>
+        <div id="verdict" role="status">
+          <strong id="verdict-word"></strong>
+          <span id="verdict-note"></span>
+          <span id="lyap"></span>
         </div>
+        <p id="atlas-hover" class="hint"></p>
+      </section>
 
-        <!-- Butterfly Divergence Swarm Count -->
-        <div class="control-group">
-          <div style="display:flex; justify-content:space-between;">
-            <label class="control-label">Swarm Trajectories</label>
-            <span id="swarm-count-val" class="param-num-val">3</span>
-          </div>
-          <input type="range" id="swarm-count-input" min="1" max="15" step="1" value="3" data-tooltip="Number of parallel trajectories starting with microscopic initial differences" />
+      <section>
+        <div class="section-head">
+          <h2>Parameters</h2>
+          <button id="reset-params" class="link" type="button">Reset</button>
         </div>
+        <div id="params"></div>
+      </section>
 
-        <!-- Speed -->
-        <div class="control-group">
-          <div style="display:flex; justify-content:space-between;">
-            <label class="control-label">Simulation Speed</label>
-            <span id="speed-val" class="param-num-val">1.0x</span>
-          </div>
-          <input type="range" id="speed-input" min="0.1" max="3.0" step="0.1" value="1.0" data-tooltip="Simulation integration time step velocity" />
+      <section>
+        <div class="section-head"><h2>Playback</h2></div>
+        <div id="playback"></div>
+        <div class="row-links">
+          <button id="btn-pause" class="link" type="button" aria-pressed="false" title="Space">Pause</button>
+          <button id="btn-restart" class="link" type="button" title="Start the picture again from scratch (R)">Restart</button>
+          <button id="btn-orbit" class="link" type="button" aria-pressed="false" title="Turn the picture slowly (A)">Auto-rotate</button>
+          <button id="btn-view" class="link" type="button" title="Reset the view (V)">Reset view</button>
+          <button id="btn-image-sheet" class="link only-compact" type="button">Save image</button>
         </div>
+      </section>
 
-        <!-- Trail Decay -->
-        <div class="control-group">
-          <div style="display:flex; justify-content:space-between;">
-            <label class="control-label">Motion Trail Persistence</label>
-            <span id="decay-val" class="param-num-val">0.06</span>
-          </div>
-          <input type="range" id="decay-input" min="0.01" max="0.30" step="0.01" value="0.06" data-tooltip="Adjust visual exposure persistence and motion blur" />
-        </div>
-
-        <!-- Dynamic Equation Parameters Header -->
-        <div style="margin-top: 6px;">
-          <span class="control-label" style="text-transform: uppercase; font-size: 11px; letter-spacing: 0.5px;">System Parameters</span>
-        </div>
-
-        <!-- Dynamic Parameter Sliders Container -->
-        <div id="dynamic-params"></div>
-      </div>
+      <details id="equations">
+        <summary><h2>Equations</h2></summary>
+        <p id="system-credit" class="credit"></p>
+        <div id="eq-body"></div>
+        <p id="eq-error" class="notice" role="status"></p>
+        <button id="edit-btn" class="link" type="button" aria-pressed="false">Edit the equations</button>
+      </details>
     </aside>
 
-    <!-- LIVE DRAGGABLE MUSEUM TOUR DECK (Editorial Science Curation) -->
-    <div id="museum-tour-deck" class="museum-tour-deck">
-      <div id="tour-deck-header" class="deck-header" title="Click and drag to reposition anywhere on screen">
-        <div class="deck-title-group">
-          <span id="tour-category-badge" class="badge">3D CONTINUOUS ATTRACTOR</span>
-          <h3 id="tour-title">The Butterfly Effect (Lorenz 1963)</h3>
-          <span id="tour-subtitle" class="deck-subtitle">How a 3-Decimal Rounding Error Destroyed Determinism</span>
-          <span id="tour-author" class="deck-author">Edward Lorenz (MIT, 1963)</span>
-        </div>
-        <div class="deck-window-controls">
-          <button id="tour-deck-minimize" class="deck-btn-icon" data-tooltip="Minimize / restore exhibit story deck" aria-label="Minimize Tour Deck"><i class="fas fa-window-minimize"></i></button>
-          <button id="tour-deck-close" class="deck-btn-icon" data-tooltip="Close museum tour" aria-label="Close Tour Deck"><i class="fas fa-times"></i></button>
-        </div>
-      </div>
+    <nav id="actions" aria-label="Actions">
+      <button id="btn-sound" class="btn" type="button" aria-pressed="false" title="Hear the orbit (S)">Sound off</button>
+      <button id="btn-image" class="btn" type="button" title="Save the picture as a PNG">Save image</button>
+      <button id="btn-link" class="btn" type="button" title="Copy a link to exactly this view">Copy link</button>
+      <button id="btn-help" class="btn" type="button" title="Controls and shortcuts (?)" aria-label="Help">?</button>
+    </nav>
 
-      <div class="deck-body">
-        <!-- The Narrative -->
-        <div class="deck-section">
-          <div class="deck-section-title"><i class="fas fa-lightbulb"></i> The Big Discovery</div>
-          <p id="tour-narrative" class="deck-text"></p>
-        </div>
+    <div id="mobile-bar" class="system-row" aria-label="System">
+      <button id="m-prev" class="step" type="button" aria-label="Previous system">‹</button>
+      <button id="m-system" class="system-btn" type="button" aria-haspopup="dialog">
+        <span id="m-system-name">Lorenz</span>
+        <span class="all">all systems</span>
+      </button>
+      <button id="m-next" class="step" type="button" aria-label="Next system">›</button>
+    </div>
 
-        <!-- Look Closer (Visual Cues) -->
-        <div class="deck-section visual-cue-section">
-          <div class="deck-section-title"><i class="fas fa-eye"></i> Look Closer: What To Watch On Screen</div>
-          <p id="tour-visual-cue" class="deck-text"></p>
-        </div>
+    <div id="status" aria-hidden="true"></div>
+    <div id="toast" role="status"></div>
 
-        <!-- Interactive Experiment -->
-        <div class="deck-section experiment-section">
-          <div class="deck-section-title"><i class="fas fa-flask"></i> Interactive Experiment: Try This Now</div>
-          <p id="tour-experiment" class="deck-text highlight-experiment"></p>
-        </div>
-
-        <!-- Mathematical Architecture -->
-        <div class="deck-section">
-          <div class="deck-section-title"><i class="fas fa-square-root-variable"></i> Mathematical Architecture</div>
-          <div id="tour-formula" class="deck-formula-box"></div>
-          <p id="tour-physics" class="deck-subtext"></p>
-        </div>
-
-        <!-- Real-World Impact -->
-        <div class="deck-section">
-          <div class="deck-section-title"><i class="fas fa-earth-americas"></i> Why It Matters Today</div>
-          <p id="tour-impact" class="deck-text"></p>
-        </div>
-      </div>
-
-      <div class="deck-footer">
-        <button id="tour-prev-btn" class="btn-glass" data-tooltip="Go to previous exhibit"><i class="fas fa-chevron-left"></i> Previous</button>
-        <div class="tour-nav-center">
-          <select id="tour-exhibit-select" class="glass-select" style="max-width: 250px;" data-tooltip="Jump to any exhibit"></select>
-          <span id="tour-index-indicator" class="tour-index">1 / 13</span>
-        </div>
-        <button id="tour-next-btn" class="btn-glass btn-primary" data-tooltip="Go to next exhibit">Next <i class="fas fa-chevron-right"></i></button>
+    <div id="commands" class="overlay" hidden>
+      <div class="cmd" role="dialog" aria-label="Choose a system">
+        <input type="text" placeholder="Search systems" aria-label="Search systems" role="combobox" aria-expanded="true" aria-controls="cmd-list" autocomplete="off" spellcheck="false" />
+        <div id="cmd-list" class="cmd-list" role="listbox"></div>
       </div>
     </div>
 
-    <!-- Floating Bottom Bar: Metrics & Creator Credit -->
-    <div class="bottom-bar">
-      <div class="metrics-hud">
-        <div class="metric-item">
-          <i class="fas fa-tachometer-alt"></i>
-          <span id="stats-fps" class="metric-val">60 FPS</span>
-        </div>
-        <div class="metric-item">
-          <i class="fas fa-layer-group"></i>
-          <span id="stats-rate" class="metric-val">2.4M iter</span>
-        </div>
-        <div class="metric-item">
-          <i class="fas fa-feather-pointed"></i>
-          <span>Lyapunov Divergence:</span>
-          <span id="stats-divergence" class="metric-val">0.000</span>
-        </div>
-      </div>
-
-      <a href="https://github.com/Sheng254/ChaosVision" target="_blank" rel="noopener noreferrer" class="creator-badge">
-        <i class="fab fa-github"></i>
-        <span>ChaosVision · © 2026 Sheng254</span>
-      </a>
-    </div>
-
-    <!-- User Guide and Studio Tutorial Modal (How to use) -->
-    <div id="tutorial-modal" class="modal-overlay">
-      <div class="modal-card" style="max-width: 840px;">
-        <div class="modal-header">
-          <h2><i class="fas fa-book-open"></i> Studio Guide and Tutorial</h2>
-          <button id="tutorial-modal-close" class="modal-close" data-tooltip="Close tutorial"><i class="fas fa-times"></i></button>
-        </div>
-        <div class="modal-body">
-          <div class="tutorial-grid">
-            <div class="tutorial-card">
-              <div class="tutorial-card-icon"><i class="fas fa-compass"></i></div>
-              <h3>1. 3D Camera and Navigation</h3>
-              <p>Navigate and inspect the dynamical patterns from any perspective:</p>
-              <ul>
-                <li><strong>3D Orbit / Rotate:</strong> Left-click and drag anywhere on the canvas</li>
-                <li><strong>Pan View:</strong> Right-click and drag, or Shift + Drag</li>
-                <li><strong>Zoom In / Out:</strong> Mouse wheel scroll or trackpad pinch</li>
-                <li><strong>Recenter Camera:</strong> Click "Recenter" in the top bar or press <kbd>R</kbd></li>
-              </ul>
-            </div>
-
-            <div class="tutorial-card">
-              <div class="tutorial-card-icon"><i class="fas fa-sliders"></i></div>
-              <h3>2. The Dynamical Control Deck</h3>
-              <p>Fine-tune the mathematical physics in real time:</p>
-              <ul>
-                <li><strong>System Parameters:</strong> Sliders dynamically adapt to the active model</li>
-                <li><strong>Swarm Trajectories:</strong> Spawn parallel paths with 0.0001 initial offset</li>
-                <li><strong>Color Palettes:</strong> Choose from curated bioluminescent gradients</li>
-                <li><strong>Simulation Speed:</strong> Speed up or slow down integration time</li>
-              </ul>
-            </div>
-
-            <div class="tutorial-card">
-              <div class="tutorial-card-icon"><i class="fas fa-square-root-variable"></i></div>
-              <h3>3. Equation Editor & Custom Sandbox</h3>
-              <p>Select <strong>"Custom Formula Sandbox"</strong> from the dropdown to craft custom dynamical systems:</p>
-              <ul>
-                <li><strong>Visual Math Typography:</strong> Enter fractions, exponents (<code>x²</code>), radicals (<code>√</code>), and absolute values (<code>|x|</code>) in real time</li>
-                <li><strong>2D & 3D Multi-Equation Slots:</strong> Write <code>x<sub>n+1</sub></code> and <code>y<sub>n+1</sub></code> for 2D discrete maps, or add <code>z<sub>n+1</sub></code> to create 3D volumetric attractors</li>
-                <li><strong>Auto-Generated Sliders:</strong> Introducing custom variables (e.g. <em>a</em>, <em>b</em>, <em>c</em>, <em>u</em>) instantly generates live tuning sliders in the drawer</li>
-                <li><strong>On-Screen Math Keypad:</strong> Click the keyboard icon for one-tap entry of mathematical functions and constants (&pi;, &theta;)</li>
-                <li><strong>High-Speed Execution:</strong> Compiled natively with zero allocation for fluid 60 FPS simulation</li>
-              </ul>
-            </div>
-
-            <div class="tutorial-card">
-              <div class="tutorial-card-icon"><i class="fas fa-cubes"></i></div>
-              <h3>4. Audio and Studio Exports</h3>
-              <p>Immerse yourself and capture high-resolution media:</p>
-              <ul>
-                <li><strong>Audio:</strong> Click "Audio: ON" for soothing Zen singing bowls</li>
-                <li><strong>Vector SVG:</strong> Export plotter vector line drawings</li>
-                <li><strong>4K Wallpaper:</strong> Generates a pristine 3840x2160 PNG render</li>
-                <li><strong>Share:</strong> Copies link preserving your exact parameters</li>
-              </ul>
-            </div>
-          </div>
-
-          <!-- Keyboard Shortcuts Strip -->
-          <div class="keyboard-shortcuts-strip">
-            <h4><i class="fas fa-keyboard"></i> Studio Keyboard Shortcuts</h4>
-            <div class="shortcuts-row">
-              <div class="shortcut-item"><kbd>T</kbd> <span>Open Tutorial</span></div>
-              <div class="shortcut-item"><kbd>R</kbd> <span>Recenter Camera View</span></div>
-              <div class="shortcut-item"><kbd>M</kbd> <span>Toggle Ambient Audio</span></div>
-              <div class="shortcut-item"><kbd>H</kbd> <span>Toggle Controls Drawer</span></div>
-            </div>
-          </div>
-
-          <!-- Open Source Attribution Footer Banner -->
-          <div class="modal-attribution-footer">
-            <div class="attribution-left">
-              <i class="fab fa-github" style="font-size: 20px; color: var(--accent-cyan);"></i>
-              <div>
-                <div style="font-weight: 600; color: #fff; font-size: 13px;">ChaosVision · Open Source Laboratory</div>
-                <div style="color: var(--text-muted); font-size: 11px;">Created by <strong>Sheng254</strong> under the MIT License © 2026</div>
-              </div>
-            </div>
-            <a href="https://github.com/Sheng254/ChaosVision" target="_blank" rel="noopener noreferrer" class="btn-glass btn-primary" style="padding: 6px 12px; font-size: 12px;">
-              <i class="fab fa-github"></i> Star on GitHub
-            </a>
-          </div>
-        </div>
+    <div id="help" class="overlay" hidden>
+      <div class="help" role="dialog" aria-label="How to use ChaosVision">
+        <div class="section-head"><h2>How it works</h2><button id="help-close" class="link" type="button">Close</button></div>
+        <p>The square map shows, for every pair of parameter values, whether the system is orderly (blue) or chaotic (amber). Drag across it and the picture and the sound follow.</p>
+        <dl>
+          <dt>Picture</dt><dd class="for-mouse">Drag to turn it. Scroll to zoom. Shift-drag to move it. Double-click to reset.</dd>
+          <dd class="for-touch">Drag to turn it. Pinch to zoom, and move it with two fingers. Double-tap to reset.</dd>
+          <dt>Map</dt><dd class="for-mouse">Drag to change two parameters at once. Scroll to zoom in. Double-click to reset.</dd>
+          <dd class="for-touch">Drag to change two parameters at once. Double-tap to reset.</dd>
+          <dt>Sliders</dt><dd>Drag, or click the number to type one.</dd>
+          <dt>Sound</dt><dd>One orbit played as notes. In order the phrase repeats; in chaos it never does. The bright trace on the picture is the orbit you hear.</dd>
+          <dt>Colour</dt><dd>Blue is order and amber is chaos, on the map and in the picture.</dd>
+        </dl>
+        <table>
+          <tr><td><kbd>←</kbd> <kbd>→</kbd></td><td>Previous, next system</td><td><kbd>/</kbd></td><td>All systems</td></tr>
+          <tr><td><kbd>S</kbd></td><td>Sound</td><td><kbd>Space</kbd></td><td>Pause</td></tr>
+          <tr><td><kbd>R</kbd></td><td>Restart</td><td><kbd>A</kbd></td><td>Auto-rotate</td></tr>
+          <tr><td><kbd>V</kbd></td><td>Reset the view</td><td><kbd>H</kbd></td><td>Hide the controls</td></tr>
+        </table>
       </div>
     </div>
 
-    <!-- Search Engine Indexing & Accessible Fallback Content (Rendered for Web Crawlers and Non-JS Clients) -->
+    <div id="fatal" hidden>
+      <h1>ChaosVision</h1>
+      <p></p>
+    </div>
+
     <noscript>
-      <section class="sr-noscript-content" style="padding: 24px; color: #f8f9fa; background: #05050a; font-family: sans-serif; line-height: 1.6; max-width: 900px; margin: 0 auto;">
-        <h2>ChaosVision — Interactive 3D Strange Attractors & Chaos Theory Laboratory</h2>
-        <p>ChaosVision is an interactive computational laboratory and generative art studio for non-linear dynamical systems, deterministic chaos, strange attractors, double pendulum swarms, and fractal bifurcations.</p>
-        
-        <h3>Dynamical Systems & Mathematical Models</h3>
-        <ul>
-          <li><strong>Lorenz Attractor (3D Continuous):</strong> Discovered by Edward Lorenz in 1963 at MIT. Demonstrates deterministic chaos and the Butterfly Effect in atmospheric convection. Differential equations: dx/dt = &sigma;(y - x), dy/dt = x(&rho; - z) - y, dz/dt = xy - &beta;z.</li>
-          <li><strong>Aizawa Attractor (3D Continuous):</strong> Sphere-inverting continuous 3D attractor featuring rotating vortex structures and topological manifolds.</li>
-          <li><strong>Thomas Labyrinth (3D Continuous):</strong> Cyclically symmetric non-linear differential equations producing a frictionless 3D labyrinthine trajectory.</li>
-          <li><strong>Rössler Attractor (3D Continuous):</strong> Continuous 3D chaotic attractor exhibiting topological Möbius band stretching and folding.</li>
-          <li><strong>Chen System (3D Continuous):</strong> Dual-vortex chaotic system bridging Lorenz-type attractors with hyperchaotic topologies.</li>
-          <li><strong>Halvorsen Attractor (3D Continuous):</strong> Tri-symmetric cyclically coupled differential equations with striking orbital lobes.</li>
-          <li><strong>Peter de Jong Map (2D Discrete):</strong> Sinusoidal discrete iterative map producing smooth, woven silk-like fractal attractor density manifolds.</li>
-          <li><strong>Clifford Map (2D Discrete):</strong> Toroidal sinusoidal lattice map generating complex geometric interference patterns and strange attractors.</li>
-          <li><strong>Hopalong Attractor (2D Discrete):</strong> Discrete fractal web discovered by Barry Martin using signum and square root perturbations.</li>
-          <li><strong>Ikeda Map (2D Discrete):</strong> Discrete dynamical system modeling optical bistability, non-linear dielectric laser cavity phase shifts, and chaos.</li>
-          <li><strong>Gumowski-Mira Map (2D Discrete):</strong> High-energy particle accelerator dynamics map developed at CERN displaying intricate resonant islands.</li>
-          <li><strong>Tinkerbell Map (2D Discrete):</strong> 2D quadratic dynamical map producing pinned swirling vortices and discrete chaotic orbits.</li>
-          <li><strong>Double Pendulum Swarm (Lagrangian Mechanics):</strong> Chaotic mechanical double pendulum integrated via 4th-Order Runge-Kutta (RK4) with real-time Lyapunov divergence tracking.</li>
-          <li><strong>Feigenbaum Bifurcation Cascade (3D Delay Manifold):</strong> Spatial 3D delay-coordinate embedding (r, x_n, x_{n-1}) visualizing period-doubling route to chaos.</li>
-          <li><strong>Visual AST Equation Editor & Custom Sandbox:</strong> Safe AST tokenizer and bytecode formula compiler for real-time 2D/3D custom mathematical expressions.</li>
-        </ul>
-
-        <h3>Core Computational & Studio Capabilities</h3>
-        <ul>
-          <li><strong>Numerical Integrator:</strong> Runge-Kutta 4th-Order (RK4) solver with adaptive sub-stepping up to 64 steps/frame.</li>
-          <li><strong>Generative Soundscape:</strong> 8-Voice polyphonic Web Audio API sonification tuned to harmonic pentatonic scales ($C_4$ to $C_6$).</li>
-          <li><strong>Exporters:</strong> Asynchronous 4K Ultra-HD offscreen renderer and universal vector SVG export for plotters.</li>
-        </ul>
+      <section style="padding: 24px; color: #d9d5cc; background: #07070a; font-family: monospace; line-height: 1.6; max-width: 760px; margin: 0 auto;">
+        <h1>ChaosVision: an atlas of chaos</h1>
+        <p>ChaosVision draws strange attractors with GPU particles next to a live map of the largest Lyapunov exponent over parameter space. Drag across the map and the attractor, and its sound, change with it. It needs JavaScript and WebGL2.</p>
+        <p>Flows: Lorenz, Rössler, Chen, Chua circuit, Rikitake dynamo, Thomas, Halvorsen, Aizawa, Dadras, Sprott jerk, Nosé–Hoover, Hénon–Heiles, Duffing, forced Van der Pol, Hindmarsh–Rose neuron, double pendulum. Maps: logistic, Gauss, circle, Hénon, Lozi, Ikeda, standard, Tinkerbell, Clifford, De Jong, Gumowski–Mira. You can also write your own equations.</p>
       </section>
     </noscript>
 
-    <!-- Application Script (ES Module) -->
     <script type="module" src="src/main.js"></script>
   </body>
 </html>
